@@ -1,0 +1,4 @@
+repository "tani/tani 2026-06-21_11-28-36@18968294556499@cloud"
+  path "/"
+    br "/main"
+    co "/main"

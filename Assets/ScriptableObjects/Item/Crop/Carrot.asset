@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89f41a923481a2e4eba80e82b1ee7c10, type: 3}
+  m_Name: Carrot
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropName: Carrot
+  growthSprites:
+  - {fileID: -4589858782877362093, guid: 0664c7754f48c704db46d0175d6c58e4, type: 3}
+  - {fileID: -1155486168486944139, guid: e84064ffce7571a43bf290f12d66f546, type: 3}
+  - {fileID: -3616871226989106798, guid: e91273d7d8e20b640875a13880019478, type: 3}
+  - {fileID: 2288580185458606559, guid: b36e4e9f96c580d4d8b329947492b9ee, type: 3}
+  - {fileID: -3829704256182829468, guid: 5b2ce3e244b07ad468652f99b919fe80, type: 3}
+  growTime: 12
+  harvestItem: {fileID: 11400000, guid: 76b7bc4f22fad0741a09dcde5a36f00b, type: 2}
+  harvestAmount: 2
